@@ -1,0 +1,125 @@
+// Biblioteca fonética — inglés americano general (General American).
+// Inventario de símbolos tomado de la clave de pronunciación americana del
+// Oxford Learner's Dictionaries (consultada el 14-12-2026):
+// https://www.oxfordlearnersdictionaries.com/about/pronunciation_american_english
+// Diferencias de notación: Oxford escribe "y" para /j/ y "ɵ" para /θ/. Aquí usamos
+// los símbolos IPA oficiales /j/ y /θ/. Otros diccionarios (p. ej. Cambridge) añaden
+// marcas de longitud (/iː/, /uː/, /ɑː/) y escriben /e/ en lugar de /ɛ/: son
+// convenciones distintas para los mismos sonidos, no errores.
+//
+// "es" indica si el sonido existe en español (yes / similar / no).
+// Las descripciones articulatorias son generales y orientativas.
+
+export const PHONEMES = [
+  // ---- Vocales ----
+  { ipa: 'i', group: 'vowel', key: 'see', words: ['see', 'tea', 'green', 'key'], es: 'similar',
+    tip: 'Parecida a la "i" española, pero algo más larga y tensa. Labios estirados, como sonriendo.',
+    pair: 'ɪ' },
+  { ipa: 'ɪ', group: 'vowel', key: 'sit', words: ['sit', 'big', 'fish', 'this'], es: 'no',
+    tip: 'Más corta y relajada que la "i" española, a medio camino hacia la "e". La lengua baja un poco y se relaja.',
+    pair: 'i' },
+  { ipa: 'ɛ', group: 'vowel', key: 'ten', words: ['ten', 'bed', 'red', 'yes'], es: 'similar',
+    tip: 'Muy parecida a la "e" española de "mes", un poco más abierta.', pair: 'æ' },
+  { ipa: 'æ', group: 'vowel', key: 'cat', words: ['cat', 'apple', 'black', 'man'], es: 'no',
+    tip: 'Entre la "a" y la "e" españolas. Abre bien la boca como para decir "a" pero con la lengua adelantada como para "e".',
+    pair: 'ɛ' },
+  { ipa: 'ɑ', group: 'vowel', key: 'hot', words: ['hot', 'father', 'stop', 'box'], es: 'similar',
+    tip: 'Parecida a la "a" española pero producida más atrás en la boca, con la mandíbula bien abierta.',
+    pair: 'ʌ' },
+  { ipa: 'ɔ', group: 'vowel', key: 'saw', words: ['saw', 'law', 'thought', 'call'], es: 'similar',
+    tip: 'Una "o" abierta con los labios algo redondeados. Variación importante: muchos estadounidenses la pronuncian igual que /ɑ/ (fusión "cot–caught").',
+    pair: 'ɑ' },
+  { ipa: 'ʊ', group: 'vowel', key: 'put', words: ['put', 'book', 'good', 'look'], es: 'no',
+    tip: 'Más corta y relajada que la "u" española, con los labios menos redondeados.', pair: 'u' },
+  { ipa: 'u', group: 'vowel', key: 'too', words: ['too', 'food', 'blue', 'school'], es: 'similar',
+    tip: 'Parecida a la "u" española, más larga. Labios redondeados.', pair: 'ʊ' },
+  { ipa: 'ʌ', group: 'vowel', key: 'cup', words: ['cup', 'love', 'sun', 'money'], es: 'no',
+    tip: 'Una vocal central y breve, parecida a una "a" relajada con la boca poco abierta. Aparece en sílabas acentuadas.',
+    pair: 'ɑ' },
+  { ipa: 'ə', group: 'vowel', key: 'about', words: ['about', 'banana', 'sofa', 'today'], es: 'no',
+    tip: 'La schwa: la vocal más relajada posible, con la boca en reposo. Solo aparece en sílabas sin acento.',
+    pair: 'ʌ' },
+  { ipa: 'ər', group: 'vowel', key: 'bird', words: ['bird', 'her', 'work', 'teacher'], es: 'no',
+    tip: 'Vocal con color de "r": la punta de la lengua se curva hacia atrás o se recoge sin tocar el paladar mientras suena la vocal.',
+    pair: 'ɑr' },
+  // ---- Diptongos ----
+  { ipa: 'eɪ', group: 'diphthong', key: 'say', words: ['say', 'name', 'day', 'great'], es: 'similar',
+    tip: 'Como "ei" de "rey". En inglés es un solo sonido que se desliza de /e/ hacia /ɪ/.', pair: 'ɛ' },
+  { ipa: 'aɪ', group: 'diphthong', key: 'five', words: ['five', 'my', 'time', 'eye'], es: 'yes',
+    tip: 'Como "ai" de "aire".', pair: 'eɪ' },
+  { ipa: 'ɔɪ', group: 'diphthong', key: 'boy', words: ['boy', 'toy', 'coin', 'voice'], es: 'yes',
+    tip: 'Como "oi" de "hoy".', pair: 'aɪ' },
+  { ipa: 'aʊ', group: 'diphthong', key: 'now', words: ['now', 'house', 'out', 'brown'], es: 'yes',
+    tip: 'Como "au" de "aula".', pair: 'oʊ' },
+  { ipa: 'oʊ', group: 'diphthong', key: 'go', words: ['go', 'no', 'home', 'phone'], es: 'no',
+    tip: 'Empieza en una "o" y se desliza hacia una "u" corta, redondeando más los labios. Una "o" pura española suena extranjera aquí.',
+    pair: 'ɔ' },
+  // ---- Consonantes ----
+  { ipa: 'p', group: 'consonant', key: 'pen', words: ['pen', 'pay', 'happy'], es: 'similar',
+    tip: 'Al inicio de sílaba acentuada sale con un soplo de aire (aspiración). Pon la mano delante de la boca: "pen" debe soplar.', pair: 'b' },
+  { ipa: 'b', group: 'consonant', key: 'bad', words: ['bad', 'big', 'job'], es: 'similar',
+    tip: 'Siempre con los labios totalmente cerrados, también entre vocales (en español a veces se relaja: "cabo").', pair: 'v' },
+  { ipa: 't', group: 'consonant', key: 'tea', words: ['tea', 'time', 'water'], es: 'similar',
+    tip: 'La lengua toca la encía detrás de los dientes superiores, no los dientes. En inglés americano, entre vocales suele convertirse en un toque rápido parecido a la "r" suave española: "water", "city" (t batida).', pair: 'd' },
+  { ipa: 'd', group: 'consonant', key: 'did', words: ['did', 'day', 'red'], es: 'similar',
+    tip: 'La lengua toca la encía detrás de los dientes. No se suaviza entre vocales como en "cada".', pair: 'ð' },
+  { ipa: 'k', group: 'consonant', key: 'cat', words: ['cat', 'key', 'back'], es: 'similar',
+    tip: 'Con aspiración (soplo) al inicio de sílaba acentuada.', pair: 'ɡ' },
+  { ipa: 'ɡ', group: 'consonant', key: 'got', words: ['got', 'go', 'bag'], es: 'similar',
+    tip: 'Siempre como la "g" de "gato", nunca como la "j" española.', pair: 'k' },
+  { ipa: 'tʃ', group: 'consonant', key: 'chin', words: ['chin', 'church', 'watch'], es: 'yes',
+    tip: 'Como la "ch" de "chocolate".', pair: 'ʃ' },
+  { ipa: 'dʒ', group: 'consonant', key: 'June', words: ['June', 'job', 'age'], es: 'no',
+    tip: 'Es la versión sonora de "ch": la "y" fuerte de algunas variedades del español ("yo" enfático). Las cuerdas vocales vibran.', pair: 'tʃ' },
+  { ipa: 'f', group: 'consonant', key: 'fall', words: ['fall', 'fish', 'phone'], es: 'yes',
+    tip: 'Como la "f" española.', pair: 'v' },
+  { ipa: 'v', group: 'consonant', key: 'voice', words: ['voice', 'very', 'love'], es: 'no',
+    tip: 'Los dientes superiores tocan el labio inferior (como para "f") y la voz vibra. No es una "b": los labios no se juntan.', pair: 'b' },
+  { ipa: 'θ', group: 'consonant', key: 'thin', words: ['thin', 'think', 'three'], es: 'similar',
+    tip: 'Como la "z" o "c" del español de España ("zapato"). Punta de la lengua entre los dientes, soplando, sin voz.', pair: 's' },
+  { ipa: 'ð', group: 'consonant', key: 'then', words: ['then', 'this', 'mother'], es: 'similar',
+    tip: 'Misma posición que /θ/ pero con vibración de la voz. Se parece a la "d" suave de "cada".', pair: 'd' },
+  { ipa: 's', group: 'consonant', key: 'so', words: ['so', 'see', 'bus'], es: 'yes',
+    tip: 'Como la "s" española. Ojo: el inglés no admite "s" + consonante al inicio con "e" delante: "Spain", no "Espain".', pair: 'z' },
+  { ipa: 'z', group: 'consonant', key: 'zoo', words: ['zoo', 'is', 'roses'], es: 'no',
+    tip: 'Como /s/ pero con vibración de la voz, como el zumbido de una abeja. Toca tu garganta: debe vibrar.', pair: 's' },
+  { ipa: 'ʃ', group: 'consonant', key: 'she', words: ['she', 'shop', 'nation'], es: 'no',
+    tip: 'Como el sonido "sh" que usamos para pedir silencio. Labios algo redondeados.', pair: 's' },
+  { ipa: 'ʒ', group: 'consonant', key: 'vision', words: ['vision', 'usually', 'measure'], es: 'no',
+    tip: 'La versión sonora de /ʃ/, parecida a la "y/ll" del español rioplatense en "yo".', pair: 'ʃ' },
+  { ipa: 'h', group: 'consonant', key: 'how', words: ['how', 'hat', 'hello'], es: 'similar',
+    tip: 'Un soplo suave de aire, mucho más suave que la "j" española. No raspa la garganta.', pair: 'x' },
+  { ipa: 'm', group: 'consonant', key: 'man', words: ['man', 'my', 'time'], es: 'yes', tip: 'Como la "m" española.' },
+  { ipa: 'n', group: 'consonant', key: 'no', words: ['no', 'name', 'ten'], es: 'yes', tip: 'Como la "n" española.' },
+  { ipa: 'ŋ', group: 'consonant', key: 'sing', words: ['sing', 'long', 'thinking'], es: 'similar',
+    tip: 'Como la "n" de "tengo" o "banco": la parte posterior de la lengua toca el velo del paladar. En "-ing" no se añade una "g" fuerte.', pair: 'n' },
+  { ipa: 'l', group: 'consonant', key: 'leg', words: ['leg', 'like', 'feel'], es: 'similar',
+    tip: 'Al inicio de sílaba es parecida a la española. Al final ("feel", "ball") suena más oscura, con la lengua más atrás.' },
+  { ipa: 'r', group: 'consonant', key: 'red', words: ['red', 'right', 'very'], es: 'no',
+    tip: 'No vibra ni toca el paladar. La lengua se recoge hacia atrás y los labios se redondean un poco.' },
+  { ipa: 'j', group: 'consonant', key: 'yes', words: ['yes', 'you', 'year'], es: 'similar',
+    tip: 'Como la "i" de "hielo" en pronunciación suave. Oxford la escribe "y" en su clave americana.', pair: 'dʒ' },
+  { ipa: 'w', group: 'consonant', key: 'wet', words: ['wet', 'we', 'one'], es: 'similar',
+    tip: 'Como la "u" de "huevo": labios redondeados que se abren rápidamente.', pair: 'v' }
+];
+
+// Pares mínimos: palabras que solo se diferencian en un sonido.
+// Útiles para entrenar el oído. Todas son palabras comunes del inglés.
+export const MINIMAL_PAIRS = [
+  { a: 'ship', b: 'sheep', sounds: ['ɪ', 'i'], es: 'barco / oveja' },
+  { a: 'sit', b: 'seat', sounds: ['ɪ', 'i'], es: 'sentarse / asiento' },
+  { a: 'live', b: 'leave', sounds: ['ɪ', 'i'], es: 'vivir / irse' },
+  { a: 'bed', b: 'bad', sounds: ['ɛ', 'æ'], es: 'cama / malo' },
+  { a: 'men', b: 'man', sounds: ['ɛ', 'æ'], es: 'hombres / hombre' },
+  { a: 'cap', b: 'cup', sounds: ['æ', 'ʌ'], es: 'gorra / taza' },
+  { a: 'hat', b: 'hot', sounds: ['æ', 'ɑ'], es: 'sombrero / caliente' },
+  { a: 'full', b: 'fool', sounds: ['ʊ', 'u'], es: 'lleno / tonto' },
+  { a: 'berry', b: 'very', sounds: ['b', 'v'], es: 'baya / muy' },
+  { a: 'ban', b: 'van', sounds: ['b', 'v'], es: 'prohibir / furgoneta' },
+  { a: 'sink', b: 'think', sounds: ['s', 'θ'], es: 'fregadero / pensar' },
+  { a: 'sue', b: 'zoo', sounds: ['s', 'z'], es: 'demandar / zoológico' },
+  { a: 'sip', b: 'ship', sounds: ['s', 'ʃ'], es: 'sorbo / barco' },
+  { a: 'chair', b: 'share', sounds: ['tʃ', 'ʃ'], es: 'silla / compartir' },
+  { a: 'yet', b: 'jet', sounds: ['j', 'dʒ'], es: 'todavía / avión a reacción' },
+  { a: 'day', b: 'they', sounds: ['d', 'ð'], es: 'día / ellos' }
+];
