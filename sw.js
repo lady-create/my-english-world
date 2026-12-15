@@ -1,6 +1,6 @@
 // Service worker: guarda la app en el dispositivo para que funcione sin conexión.
 // Al publicar una versión nueva, cambia VERSION para que los dispositivos se actualicen.
-const VERSION = 'mew-202612150555-153u';
+const VERSION = 'mew-202612150600-162u';
 const ASSETS = [
   './', './index.html', './css/styles.css', './manifest.webmanifest',
   './js/app.js', './js/store.js', './js/speech.js', './js/srs.js', './js/exercises.js',
@@ -68,6 +68,15 @@ const ASSETS = [
   './data/units/A0-067.js',
   './data/units/A0-068.js',
   './data/units/A0-069.js',
+  './data/units/A0-071.js',
+  './data/units/A0-072.js',
+  './data/units/A0-073.js',
+  './data/units/A0-074.js',
+  './data/units/A0-075.js',
+  './data/units/A0-076.js',
+  './data/units/A0-077.js',
+  './data/units/A0-078.js',
+  './data/units/A0-079.js',
   './data/units/A1-001.js',
   './data/units/A1-002.js',
   './data/units/A1-003.js',

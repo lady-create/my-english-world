@@ -63,6 +63,15 @@ import A0_066 from './A0-066.js';
 import A0_067 from './A0-067.js';
 import A0_068 from './A0-068.js';
 import A0_069 from './A0-069.js';
+import A0_071 from './A0-071.js';
+import A0_072 from './A0-072.js';
+import A0_073 from './A0-073.js';
+import A0_074 from './A0-074.js';
+import A0_075 from './A0-075.js';
+import A0_076 from './A0-076.js';
+import A0_077 from './A0-077.js';
+import A0_078 from './A0-078.js';
+import A0_079 from './A0-079.js';
 import A1_001 from './A1-001.js';
 import A1_002 from './A1-002.js';
 import A1_003 from './A1-003.js';
@@ -218,6 +227,15 @@ export const CONTENT = {
   'A0-067': A0_067,
   'A0-068': A0_068,
   'A0-069': A0_069,
+  'A0-071': A0_071,
+  'A0-072': A0_072,
+  'A0-073': A0_073,
+  'A0-074': A0_074,
+  'A0-075': A0_075,
+  'A0-076': A0_076,
+  'A0-077': A0_077,
+  'A0-078': A0_078,
+  'A0-079': A0_079,
   'A1-001': A1_001,
   'A1-002': A1_002,
   'A1-003': A1_003,
