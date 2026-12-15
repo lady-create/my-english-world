@@ -1,6 +1,6 @@
 // Service worker: guarda la app en el dispositivo para que funcione sin conexión.
 // Al publicar una versión nueva, cambia VERSION para que los dispositivos se actualicen.
-const VERSION = 'mew-202612151502-198u';
+const VERSION = 'mew-202612151506-207u';
 const ASSETS = [
   './', './index.html', './css/styles.css', './manifest.webmanifest',
   './js/app.js', './js/store.js', './js/speech.js', './js/srs.js', './js/exercises.js',
@@ -203,6 +203,15 @@ const ASSETS = [
   './data/units/A2-017.js',
   './data/units/A2-018.js',
   './data/units/A2-019.js',
+  './data/units/A2-021.js',
+  './data/units/A2-022.js',
+  './data/units/A2-023.js',
+  './data/units/A2-024.js',
+  './data/units/A2-025.js',
+  './data/units/A2-026.js',
+  './data/units/A2-027.js',
+  './data/units/A2-028.js',
+  './data/units/A2-029.js',
   './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'
 ];
 self.addEventListener('install', e => {
