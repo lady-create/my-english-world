@@ -351,6 +351,15 @@ import B1_086 from './B1-086.js';
 import B1_087 from './B1-087.js';
 import B1_088 from './B1-088.js';
 import B1_089 from './B1-089.js';
+import B1_091 from './B1-091.js';
+import B1_092 from './B1-092.js';
+import B1_093 from './B1-093.js';
+import B1_094 from './B1-094.js';
+import B1_095 from './B1-095.js';
+import B1_096 from './B1-096.js';
+import B1_097 from './B1-097.js';
+import B1_098 from './B1-098.js';
+import B1_099 from './B1-099.js';
 
 export const CONTENT = {
   'A0-001': A0_001,
@@ -704,4 +713,13 @@ export const CONTENT = {
   'B1-087': B1_087,
   'B1-088': B1_088,
   'B1-089': B1_089,
+  'B1-091': B1_091,
+  'B1-092': B1_092,
+  'B1-093': B1_093,
+  'B1-094': B1_094,
+  'B1-095': B1_095,
+  'B1-096': B1_096,
+  'B1-097': B1_097,
+  'B1-098': B1_098,
+  'B1-099': B1_099,
 };

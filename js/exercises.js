@@ -24,6 +24,8 @@ const TYPE_LABEL = {
 export const typeLabel = t => TYPE_LABEL[t] || 'Ejercicio';
 
 const shuffle = a => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+// Options are shown in random order; data-opt keeps the original index, so grading is unchanged.
+const optButtons = opts => `<div class="opts">${shuffle(opts.map((o, k) => ({ o, k }))).map(({ o, k }) => `<button class="opt" data-opt="${k}">${esc(o)}</button>`).join('')}</div>`;
 
 // ------------------------------------------------------------------
 // Sesión: muestra ejercicios uno a uno, corrige, registra errores.
@@ -61,10 +63,10 @@ export class Session {
     const q = ex.q ? `<p class="ex-q">${esc(ex.q)}</p>` : '';
     switch (ex.type) {
       case 'mc':
-        return q + `<div class="opts">${ex.options.map((o, k) => `<button class="opt" data-opt="${k}">${esc(o)}</button>`).join('')}</div>`;
+        return q + optButtons(ex.options);
       case 'listen':
         return `<p class="ex-q">${ex.q ? esc(ex.q) : 'Escucha y elige lo que oyes.'}</p>${audioBtns(ex.say)}
-          <div class="opts">${ex.options.map((o, k) => `<button class="opt" data-opt="${k}">${esc(o)}</button>`).join('')}</div>`;
+          ${optButtons(ex.options)}`;
       case 'listen-type':
         return `<p class="ex-q">Escucha y escribe lo que oyes.</p>${audioBtns(ex.say)}<input class="inp" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Tu respuesta">`;
       case 'fill': case 'fix':
