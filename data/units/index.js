@@ -137,6 +137,10 @@ import A1_088 from './A1-088.js';
 import A1_089 from './A1-089.js';
 import A1_091 from './A1-091.js';
 import A1_092 from './A1-092.js';
+import A1_093 from './A1-093.js';
+import A1_094 from './A1-094.js';
+import A1_095 from './A1-095.js';
+import A1_096 from './A1-096.js';
 
 export const CONTENT = {
   'A0-001': A0_001,
@@ -276,4 +280,8 @@ export const CONTENT = {
   'A1-089': A1_089,
   'A1-091': A1_091,
   'A1-092': A1_092,
+  'A1-093': A1_093,
+  'A1-094': A1_094,
+  'A1-095': A1_095,
+  'A1-096': A1_096,
 };
