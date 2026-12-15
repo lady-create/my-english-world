@@ -225,6 +225,15 @@ import A2_066 from './A2-066.js';
 import A2_067 from './A2-067.js';
 import A2_068 from './A2-068.js';
 import A2_069 from './A2-069.js';
+import A2_071 from './A2-071.js';
+import A2_072 from './A2-072.js';
+import A2_073 from './A2-073.js';
+import A2_074 from './A2-074.js';
+import A2_075 from './A2-075.js';
+import A2_076 from './A2-076.js';
+import A2_077 from './A2-077.js';
+import A2_078 from './A2-078.js';
+import A2_079 from './A2-079.js';
 
 export const CONTENT = {
   'A0-001': A0_001,
@@ -452,4 +461,13 @@ export const CONTENT = {
   'A2-067': A2_067,
   'A2-068': A2_068,
   'A2-069': A2_069,
+  'A2-071': A2_071,
+  'A2-072': A2_072,
+  'A2-073': A2_073,
+  'A2-074': A2_074,
+  'A2-075': A2_075,
+  'A2-076': A2_076,
+  'A2-077': A2_077,
+  'A2-078': A2_078,
+  'A2-079': A2_079,
 };
