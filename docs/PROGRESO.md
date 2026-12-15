@@ -18,3 +18,4 @@ Los exámenes de módulo (A0-010, A0-020… A0-090) y el examen final A0-100 se 
 - **2026-12-14 · v1.0.0** Índice maestro de 700 unidades, app PWA con 18 secciones, biblioteca fonética (40 fonemas, 16 pares mínimos), unidades A0-001 a A0-003. Pruebas automáticas en escritorio (1366 px) y móvil (390 px): navegación por todas las secciones sin errores, exámenes de las tres unidades aprobados, errores registrados como tarjetas, progreso conservado tras recargar.
 - **2026-12-14 · v1.0.1** Unidad A0-004 (letras y sonidos).
 - **2026-12-15** Nivel A0 completo (A0-005 a A0-099; exámenes de módulo y examen final A0-100 generados). Pruebas automáticas por módulo antes de cada publicación.
+- **2026-12-15** A2-001 a A2-059 (módulos 1–6: pasado simple, relatos, futuro, Present Perfect, modales, pronombres y cuantificadores) publicados; cada módulo probado en Chromium (lecciones + examen de módulo al 100 %, sin errores).
