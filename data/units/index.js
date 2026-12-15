@@ -22,6 +22,10 @@ import A1_011 from './A1-011.js';
 import A1_012 from './A1-012.js';
 import A1_013 from './A1-013.js';
 import A1_014 from './A1-014.js';
+import A1_015 from './A1-015.js';
+import A1_016 from './A1-016.js';
+import A1_017 from './A1-017.js';
+import A1_018 from './A1-018.js';
 
 export const CONTENT = {
   'A0-001': A0_001,
@@ -46,4 +50,8 @@ export const CONTENT = {
   'A1-012': A1_012,
   'A1-013': A1_013,
   'A1-014': A1_014,
+  'A1-015': A1_015,
+  'A1-016': A1_016,
+  'A1-017': A1_017,
+  'A1-018': A1_018,
 };
