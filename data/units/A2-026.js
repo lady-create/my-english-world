@@ -43,7 +43,7 @@ export default {
     { type: 'mc', q: '"I\'m cold." — "I ___ close the window."', options: ["'ll", "'m going to", "'m closing"], answer: 0, explain: 'Ofrecimiento.' },
     { type: 'mc', q: 'Ya compraste los pasajes: "We ___ to Mexico in May."', options: ["'re flying", "'ll fly"], answer: 0, explain: 'Arrangement.' },
     { type: 'mc', q: '"My sister ___ have a baby in March." (embarazo)', options: ['is going to', 'will probably'], answer: 0, explain: 'Evidencia.' },
-    { type: 'mc', q: 'Pregunta natural sobre planes:', options: ['What are you doing on Saturday?', 'What will you do on Saturday? (más natural)'], answer: 0, explain: 'Presente continuo.' },
+    { type: 'mc', q: 'Pregunta natural sobre planes:', options: ['What are you doing on Saturday?', 'What do you do on Saturday?'], answer: 0, explain: 'Presente continuo.' },
     { type: 'mc', q: '"I promise I ___ be late again."', options: ["won't", "'m not going to"], answer: 0, explain: 'Promesa → will.' },
     { type: 'mc', q: '"The train ___ at 6:30 a.m."', options: ['leaves', 'is going to leave'], answer: 0, explain: 'Horario.' },
     { type: 'fill', q: 'I bought paint yesterday. I ___ going to paint the kitchen.', answers: ['am', "'m"], explain: 'Plan previo.' },
