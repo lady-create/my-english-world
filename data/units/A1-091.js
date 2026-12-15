@@ -63,28 +63,28 @@ Corner of Oak Street and 5th Avenue — two minutes from the subway.</p></div>
     ] }
   ],
   practice: [
-    { type: 'mc', q: 'Texto A: ¿Qué día cierra el café?', options: ['Monday', 'Saturday', 'Sunday'], answer: 2, explain: '"Closed on Sundays."' },
-    { type: 'mc', q: 'Texto A: El café con muffin cuesta $4.50…', options: ['todo el día', 'antes de las 10 a.m.', 'solo los viernes'], answer: 1, explain: '"before 10 a.m."' },
-    { type: 'mc', q: 'Texto A: Los perros pueden estar…', options: ['en todo el café', 'en la terraza', 'en ninguna parte'], answer: 1, explain: '"Dogs welcome on the terrace."' },
-    { type: 'mc', q: 'Texto B: ¿A qué hora termina de trabajar Rosa?', options: ['7 a.m.', '3 p.m.', '8 p.m.'], answer: 1, explain: '"finish at 3".' },
-    { type: 'mc', q: 'Texto B: ¿Cómo es el pueblo comparado con Lima?', options: ['más grande y ruidoso', 'más pequeño y tranquilo', 'igual'], answer: 1, explain: '"smaller than Lima and much quieter".' },
-    { type: 'mc', q: 'Texto B: ¿Con quién vive Rosa ahora?', options: ['sola', 'con una familia', 'con su jefe'], answer: 1, explain: '"I\'m living with a family".' },
-    { type: 'mc', q: 'Texto B: ¿Para qué escribe Rosa?', options: ['para quejarse', 'para contar novedades e invitar a Carla', 'para pedir dinero'], answer: 1, explain: 'Idea general (skimming).' },
-    { type: 'fill', q: 'Texto C: Daniel works as a ___ . (profesión)', answers: ['nurse'], explain: '"He\'s a nurse".' },
-    { type: 'fill', q: 'Texto C: Daniel can speak ___ languages. (número en letras)', answers: ['three', '3'], explain: 'Korean, English, Spanish.' },
-    { type: 'mc', q: 'Texto C: ¿Por qué le gusta el jardín botánico?', options: ['porque es barato', 'porque es el lugar más tranquilo del centro', 'porque trabaja allí'], answer: 1, explain: '"because it\'s the quietest place downtown".' }
+    { type: 'mc', local: true, q: 'Texto A: ¿Qué día cierra el café?', options: ['Monday', 'Saturday', 'Sunday'], answer: 2, explain: '"Closed on Sundays."' },
+    { type: 'mc', local: true, q: 'Texto A: El café con muffin cuesta $4.50…', options: ['todo el día', 'antes de las 10 a.m.', 'solo los viernes'], answer: 1, explain: '"before 10 a.m."' },
+    { type: 'mc', local: true, q: 'Texto A: Los perros pueden estar…', options: ['en todo el café', 'en la terraza', 'en ninguna parte'], answer: 1, explain: '"Dogs welcome on the terrace."' },
+    { type: 'mc', local: true, q: 'Texto B: ¿A qué hora termina de trabajar Rosa?', options: ['7 a.m.', '3 p.m.', '8 p.m.'], answer: 1, explain: '"finish at 3".' },
+    { type: 'mc', local: true, q: 'Texto B: ¿Cómo es el pueblo comparado con Lima?', options: ['más grande y ruidoso', 'más pequeño y tranquilo', 'igual'], answer: 1, explain: '"smaller than Lima and much quieter".' },
+    { type: 'mc', local: true, q: 'Texto B: ¿Con quién vive Rosa ahora?', options: ['sola', 'con una familia', 'con su jefe'], answer: 1, explain: '"I\'m living with a family".' },
+    { type: 'mc', local: true, q: 'Texto B: ¿Para qué escribe Rosa?', options: ['para quejarse', 'para contar novedades e invitar a Carla', 'para pedir dinero'], answer: 1, explain: 'Idea general (skimming).' },
+    { type: 'fill', local: true, q: 'Texto C: Daniel works as a ___ . (profesión)', answers: ['nurse'], explain: '"He\'s a nurse".' },
+    { type: 'fill', local: true, q: 'Texto C: Daniel can speak ___ languages. (número en letras)', answers: ['three', '3'], explain: 'Korean, English, Spanish.' },
+    { type: 'mc', local: true, q: 'Texto C: ¿Por qué le gusta el jardín botánico?', options: ['porque es barato', 'porque es el lugar más tranquilo del centro', 'porque trabaja allí'], answer: 1, explain: '"because it\'s the quietest place downtown".' }
   ],
   test: [
     { type: 'mc', q: 'Para encontrar rápido un precio en un texto usas…', options: ['skimming', 'scanning', 'traducción'], answer: 1, explain: 'Scanning = buscar un dato.' },
-    { type: 'mc', q: 'Texto A: ¿Dónde está el café?', options: ['En la esquina de Oak Street y 5th Avenue', 'En el metro', 'En la playa'], answer: 0, explain: 'Corner of Oak Street and 5th Avenue.' },
-    { type: 'mc', q: 'Texto A: ¿A qué hora abre?', options: ['7 a.m.', '9 a.m.', '10 a.m.'], answer: 0, explain: '7 a.m. – 9 p.m.' },
-    { type: 'mc', q: 'Texto B: Sobre su jefe, Rosa dice que es…', options: ['muy amable', 'un poco estricto', 'divertido'], answer: 1, explain: '"a bit strict".' },
-    { type: 'mc', q: 'Texto B: Según Rosa, los mariscos del pueblo son…', options: ['caros', 'los mejores que conoce', 'malos'], answer: 1, explain: '"the best I know".' },
-    { type: 'mc', q: 'Texto C: ¿Cuándo enseña Daniel primeros auxilios?', options: ['Todos los sábados por la mañana', 'Los domingos', 'Todas las noches'], answer: 0, explain: '"Every Saturday morning".' },
-    { type: 'mc', q: 'Texto C: ¿A quién enseña?', options: ['a enfermeras', 'a adolescentes', 'a niños pequeños'], answer: 1, explain: 'teenagers.' },
+    { type: 'mc', local: true, q: 'Texto A: ¿Dónde está el café?', options: ['En la esquina de Oak Street y 5th Avenue', 'En el metro', 'En la playa'], answer: 0, explain: 'Corner of Oak Street and 5th Avenue.' },
+    { type: 'mc', local: true, q: 'Texto A: ¿A qué hora abre?', options: ['7 a.m.', '9 a.m.', '10 a.m.'], answer: 0, explain: '7 a.m. – 9 p.m.' },
+    { type: 'mc', local: true, q: 'Texto B: Sobre su jefe, Rosa dice que es…', options: ['muy amable', 'un poco estricto', 'divertido'], answer: 1, explain: '"a bit strict".' },
+    { type: 'mc', local: true, q: 'Texto B: Según Rosa, los mariscos del pueblo son…', options: ['caros', 'los mejores que conoce', 'malos'], answer: 1, explain: '"the best I know".' },
+    { type: 'mc', local: true, q: 'Texto C: ¿Cuándo enseña Daniel primeros auxilios?', options: ['Todos los sábados por la mañana', 'Los domingos', 'Todas las noches'], answer: 0, explain: '"Every Saturday morning".' },
+    { type: 'mc', local: true, q: 'Texto C: ¿A quién enseña?', options: ['a enfermeras', 'a adolescentes', 'a niños pequeños'], answer: 1, explain: 'teenagers.' },
     { type: 'mc', q: '"Actually" significa…', options: ['actualmente', 'en realidad', 'activamente'], answer: 1, explain: 'Falso amigo.' },
-    { type: 'fill', q: 'Texto C: In his free time, Daniel plays the ___.', answers: ['guitar'], explain: 'plays the guitar.' },
-    { type: 'fill', q: 'Texto B: Rosa invites Carla to visit in ___. (mes)', answers: ['March', 'march'], explain: 'March.' }
+    { type: 'fill', local: true, q: 'Texto C: In his free time, Daniel plays the ___.', answers: ['guitar'], explain: 'plays the guitar.' },
+    { type: 'fill', local: true, q: 'Texto B: Rosa invites Carla to visit in ___. (mes)', answers: ['March', 'march'], explain: 'March.' }
   ],
   summary: {
     rules: ['Anticipa: tipo de texto, autor, objetivo.', 'Skimming para la idea general; scanning para datos.', 'Deduce por contexto; usa cognados, cuidado con falsos amigos.', 'Lee las preguntas primero en un examen.'],

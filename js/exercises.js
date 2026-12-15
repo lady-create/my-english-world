@@ -203,7 +203,7 @@ export class Session {
     });
     // Cada error se convierte en una tarjeta de repaso.
     const id = 'err:' + norm((ex.q || ex.say || '') + '|' + expected).slice(0, 120);
-    addCard({ id, kind: 'error', front: ex.q || `🔊 ${ex.say}`, say: ex.say || '', back: expected, note: ex.explain || '', unit });
+    if (!ex.local) addCard({ id, kind: 'error', front: ex.q || `🔊 ${ex.say}`, say: ex.say || '', back: expected, note: ex.explain || '', unit });
   }
 
   next() { this.i++; this.render(); this.root.scrollIntoView({ behavior: 'smooth', block: 'start' }); }

@@ -459,7 +459,7 @@ function finishTest(u, r) {
 
 function testPool(u) {
   const src = u.kind === 'module-test' ? moduleLessons(u) : levelUnits(u.level).filter(x => x.kind === 'lesson');
-  return src.filter(x => CONTENT[x.id]).flatMap(x => CONTENT[x.id].test.map(e => ({ ...e, _unit: x.id })));
+  return src.filter(x => CONTENT[x.id]).flatMap(x => CONTENT[x.id].test.filter(e => !e.local).map(e => ({ ...e, _unit: x.id })));
 }
 function testUnitBody(u) {
   const need = PASS[u.kind]; const s = status(u);
@@ -558,7 +558,7 @@ const SKILLS = {
 };
 function skillView(key) {
   const sk = SKILLS[key]; const units = availableContent();
-  const items = units.flatMap(u => [...CONTENT[u.id].practice, ...(passed(u.id) ? CONTENT[u.id].test : [])].filter(e => sk.types.includes(e.type)).map(e => ({ ...e, _unit: u.id })));
+  const items = units.flatMap(u => [...CONTENT[u.id].practice, ...(passed(u.id) ? CONTENT[u.id].test : [])].filter(e => !e.local && sk.types.includes(e.type)).map(e => ({ ...e, _unit: u.id })));
   const extra = key === 'speaking' ? units.flatMap(u => CONTENT[u.id].sections.filter(s => s.type === 'vocab').flatMap(s => s.items.filter(i => !i.letter).map(i => ({ type: 'speak', say: i.ex || i.en, es: i.exEs || i.es, _unit: u.id })))) : [];
   const reading = key === 'reading' ? units.flatMap(u => CONTENT[u.id].sections.filter(s => s.type === 'dialogue').map(s => ({ u, s }))) : [];
   return `<header class="page-h"><h1>${sk.t}</h1><p class="muted">${sk.d}</p></header>
@@ -572,7 +572,7 @@ Object.keys(SKILLS).forEach(k => {
   AFTER[k] = () => {
     wireCommon();
     const units = availableContent(); const sk = SKILLS[k];
-    const items = units.flatMap(u => [...CONTENT[u.id].practice, ...(passed(u.id) ? CONTENT[u.id].test : [])].filter(e => sk.types.includes(e.type)).map(e => ({ ...e, _unit: u.id })));
+    const items = units.flatMap(u => [...CONTENT[u.id].practice, ...(passed(u.id) ? CONTENT[u.id].test : [])].filter(e => !e.local && sk.types.includes(e.type)).map(e => ({ ...e, _unit: u.id })));
     const extra = k === 'speaking' ? units.flatMap(u => CONTENT[u.id].sections.filter(s => s.type === 'vocab').flatMap(s => s.items.filter(i => !i.letter).map(i => ({ type: 'speak', say: i.ex || i.en, es: i.exEs || i.es, _unit: u.id })))) : [];
     document.getElementById('skillGo')?.addEventListener('click', e => new Session(e.target.parentElement, shuffle([...items, ...extra]).slice(0, 10), { mode: 'practice', onFinish: r => { S.log('skill', k, { score: r.score }); r.root.innerHTML = '<button class="btn soft" id="again">Otra sesión</button>'; r.root.querySelector('#again').onclick = route; } }));
     const j = document.getElementById('journal'); if (j) j.oninput = () => S.update(s => s.notes._journal = j.value);
@@ -622,7 +622,7 @@ VIEWS.exercises = () => `<header class="page-h"><h1>Ejercicios y juegos</h1><p c
   </section><section class="card" id="gameBox" hidden></section>`;
 AFTER.exercises = () => {
   const box = document.getElementById('gameBox');
-  const pool = (onlyPassed = false) => availableContent().filter(u => !onlyPassed || passed(u.id)).flatMap(u => [...CONTENT[u.id].practice, ...CONTENT[u.id].test].filter(e => e.type !== 'speak' && e.type !== 'write').map(e => ({ ...e, _unit: u.id })));
+  const pool = (onlyPassed = false) => availableContent().filter(u => !onlyPassed || passed(u.id)).flatMap(u => [...CONTENT[u.id].practice, ...CONTENT[u.id].test].filter(e => !e.local && e.type !== 'speak' && e.type !== 'write').map(e => ({ ...e, _unit: u.id })));
   document.querySelectorAll('[data-game]').forEach(b => b.onclick = () => {
     const g = b.dataset.game; box.hidden = false; box.scrollIntoView({ behavior: 'smooth' });
     if (g === 'flash') return go('#/review');
