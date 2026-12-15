@@ -38,7 +38,7 @@ export default {
     { type: 'pron', title: '5. Cambios de vocal', html: `<p>En estos plurales cambia la <b>vocal</b>, no se añade s. Escucha con atención: <i>man</i> /æ/ → <i>men</i> /ɛ/; <i>foot</i> /ʊ/ → <i>feet</i> /i/; <i>woman</i> /ʊ/ → <i>women</i> /ɪ/.</p>`,
       items: [{ en: 'man', ipa: 'mæn' }, { en: 'men', ipa: 'mɛn' }, { en: 'foot', ipa: 'fʊt' }, { en: 'feet', ipa: 'fit' }, { en: 'child', ipa: 'tʃaɪld' }, { en: 'children', ipa: 'ˈtʃɪldrən' }] },
     { type: 'secrets', items: [
-      { t: 'Restos del inglés antiguo', d: 'Plurales como men, feet o teeth conservan un cambio de vocal que era regular en el inglés antiguo. Por eso son pocos pero muy frecuentes.' },
+      { t: 'children = hijos', d: 'children también significa "hijos" (de cualquier edad): Do you have children? = ¿Tienes hijos? Un hijo o hija: a child, a son, a daughter.' },
       { t: 'Policía = plural', d: 'police también va en plural: The police are here.' }
     ] },
     { type: 'dialogue', title: '6. Ejemplo real: en el parque', lines: [
@@ -77,5 +77,5 @@ export default {
   sources: [
     { name: 'Oxford Learner\'s Dictionaries — American English pronunciation key', url: 'https://www.oxfordlearnersdictionaries.com/about/pronunciation_american_english' }
   ],
-  verification: 'Plurales irregulares estándar. La nota histórica sobre el cambio vocálico (mutación de la vocal en inglés antiguo) es una explicación general aceptada, sin fuente consultada en esta sesión. Transcripciones pendientes de contraste palabra por palabra.'
+  verification: 'Plurales irregulares estándar. Transcripciones pendientes de contraste palabra por palabra.'
 };

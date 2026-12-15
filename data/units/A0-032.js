@@ -34,7 +34,7 @@ export default {
     { type: 'pron', title: '4. a suena débil: /ə/', html: `<p>En la frase, <b>a</b> casi nunca suena /eɪ/ ("ei"): suena <b>/ə/</b>, una vocal neutra y corta. <i>a book</i> ≈ "e-BÚK". <b>an</b> suena /ən/ y se une a la palabra: <i>an apple</i> ≈ "e-NÆ-pol".</p>`,
       items: [{ en: 'a book', ipa: 'ə ˈbʊk' }, { en: 'an apple', ipa: 'ən ˈæpəl' }, { en: 'an hour', ipa: 'ən ˈaʊər' }, { en: 'a university', ipa: 'ə ˌjunɪˈvərsəti' }] },
     { type: 'secrets', items: [
-      { t: 'a/an viene de "one"', d: 'Históricamente an viene de una forma antigua de "one". La n se perdió delante de consonante, por eso hoy quedan a y an.' },
+      { t: 'Más h mudas', d: 'Las palabras con h muda son pocas pero frecuentes: an hour, an honest person, an honor (Reino Unido: honour). En EE. UU. herb también suele tener h muda: an herb.' },
       { t: 'Siglas', d: 'También manda el sonido: an FBI agent (la F se dice "ef"), a UN report (la U se dice "iu").' }
     ] },
     { type: 'dialogue', title: '5. Ejemplo real: en la mochila', lines: [
@@ -73,5 +73,5 @@ export default {
   sources: [
     { name: 'Oxford Learner\'s Dictionaries — American English pronunciation key', url: 'https://www.oxfordlearnersdictionaries.com/about/pronunciation_american_english' }
   ],
-  verification: 'Regla a/an estándar. La nota histórica (an procede de una forma antigua de "one") es la explicación habitual en diccionarios etimológicos, no consultada en esta sesión; queda pendiente de cita. Transcripciones pendientes de contraste palabra por palabra.'
+  verification: 'Regla a/an estándar. Transcripciones pendientes de contraste palabra por palabra.'
 };
