@@ -58,7 +58,7 @@ export default {
     { type: 'mc', q: 'There are too ___ cars.', options: ['many', 'much'], answer: 0, explain: 'cars contable.' },
     { type: 'fill', q: "We don't have ___ friends here.", answers: ['many'], explain: 'friends → many.' },
     { type: 'fill', q: 'I have too ___ work this week.', answers: ['much'], explain: 'work incontable.' },
-    { type: 'match', pairs: [['many', 'emails'], ['much', 'time'], ['too many', 'cars'], ['too much', 'salt']], explain: 'many/too many con contables; much/too much con incontables.' },
+    { type: 'match', pairs: [['many', 'muchos (contables)'], ['much', 'mucho (incontable)'], ['too many', 'demasiados (contables)'], ['too much', 'demasiado (incontable)']], explain: 'many/too many con contables; much/too much con incontables.' },
     { type: 'fix', q: 'Corrige: "There are too much people here."', answers: ['There are too many people here', 'There are too many people here.'], explain: 'people → many.' },
     { type: 'translate', dir: 'es-en', q: 'No tengo mucho tiempo.', answers: ["I don't have much time", 'I do not have much time', "I haven't got much time"], explain: 'much time.' },
     { type: 'speak', say: "I don't have much time. There are too many emails!", es: 'No tengo mucho tiempo. ¡Hay demasiados correos!' }
