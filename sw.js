@@ -1,10 +1,23 @@
 // Service worker: guarda la app en el dispositivo para que funcione sin conexión.
 // Al publicar una versión nueva, cambia VERSION para que los dispositivos se actualicen.
-const VERSION = 'mew-v1.0.3';
+const VERSION = 'mew-202612150105-13u';
 const ASSETS = [
-  './', './index.html', './css/styles.css', './manifest.webmanifest', './js/app.js', './js/store.js', './js/speech.js', './js/srs.js', './js/exercises.js', './data/curriculum.js', './data/phonetics.js', './data/units/index.js',
-  './data/units/A0-001.js', './data/units/A0-002.js', './data/units/A0-003.js', './data/units/A0-004.js',
-  './data/units/A1-001.js', './data/units/A1-002.js', './data/units/A1-003.js', './data/units/A1-004.js',
+  './', './index.html', './css/styles.css', './manifest.webmanifest',
+  './js/app.js', './js/store.js', './js/speech.js', './js/srs.js', './js/exercises.js',
+  './data/curriculum.js', './data/phonetics.js', './data/units/index.js',
+  './data/units/A0-001.js',
+  './data/units/A0-002.js',
+  './data/units/A0-003.js',
+  './data/units/A0-004.js',
+  './data/units/A0-005.js',
+  './data/units/A0-006.js',
+  './data/units/A0-007.js',
+  './data/units/A0-008.js',
+  './data/units/A0-009.js',
+  './data/units/A1-001.js',
+  './data/units/A1-002.js',
+  './data/units/A1-003.js',
+  './data/units/A1-004.js',
   './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'
 ];
 self.addEventListener('install', e => {

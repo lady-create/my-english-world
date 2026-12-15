@@ -80,9 +80,8 @@ Si en el futuro quieres sincronización automática, hace falta un servicio de b
 ## 6. Actualizarla
 
 1. Edita o añade archivos (por ejemplo una unidad nueva en `data/units/`).
-2. Si añades una unidad: impórtala en `data/units/index.js` y añade su ruta a la lista `ASSETS` de `sw.js`.
-3. Cambia `VERSION` en `sw.js` (por ejemplo `mew-v1.0.1`) para que los dispositivos descarguen la versión nueva.
-4. Sube los cambios a GitHub (Cloudflare publica solo) o vuelve a subir la carpeta.
+2. Si añades o quitas una unidad, ejecuta `python tools/actualizar_indice.py`. Registra todas las unidades en `data/units/index.js` y en `sw.js`, y cambia la versión para que los dispositivos descarguen la nueva.
+3. Sube los cambios a GitHub (Cloudflare publica solo) o vuelve a subir la carpeta.
 
 Las unidades son archivos de texto con una estructura fija; puedes copiar `A0-001.js` como plantilla.
 

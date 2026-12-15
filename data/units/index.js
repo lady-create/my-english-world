@@ -1,10 +1,14 @@
-// Unidades con contenido completo. Para añadir una unidad nueva:
-// 1) crea data/units/XX-NNN.js copiando la estructura de A0-001.js
-// 2) añade aquí su import y su id en AVAILABLE.
+// ARCHIVO GENERADO por tools/actualizar_indice.py: no lo edites a mano.
+// Para añadir una unidad, crea data/units/XX-NNN.js y ejecuta el script.
 import A0_001 from './A0-001.js';
 import A0_002 from './A0-002.js';
 import A0_003 from './A0-003.js';
 import A0_004 from './A0-004.js';
+import A0_005 from './A0-005.js';
+import A0_006 from './A0-006.js';
+import A0_007 from './A0-007.js';
+import A0_008 from './A0-008.js';
+import A0_009 from './A0-009.js';
 import A1_001 from './A1-001.js';
 import A1_002 from './A1-002.js';
 import A1_003 from './A1-003.js';
@@ -15,8 +19,13 @@ export const CONTENT = {
   'A0-002': A0_002,
   'A0-003': A0_003,
   'A0-004': A0_004,
+  'A0-005': A0_005,
+  'A0-006': A0_006,
+  'A0-007': A0_007,
+  'A0-008': A0_008,
+  'A0-009': A0_009,
   'A1-001': A1_001,
   'A1-002': A1_002,
   'A1-003': A1_003,
-  'A1-004': A1_004
+  'A1-004': A1_004,
 };
