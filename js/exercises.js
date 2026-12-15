@@ -63,7 +63,7 @@ export class Session {
       case 'mc':
         return q + `<div class="opts">${ex.options.map((o, k) => `<button class="opt" data-opt="${k}">${esc(o)}</button>`).join('')}</div>`;
       case 'listen':
-        return `<p class="ex-q">Escucha y elige lo que oyes.</p>${audioBtns(ex.say)}
+        return `<p class="ex-q">${ex.q ? esc(ex.q) : 'Escucha y elige lo que oyes.'}</p>${audioBtns(ex.say)}
           <div class="opts">${ex.options.map((o, k) => `<button class="opt" data-opt="${k}">${esc(o)}</button>`).join('')}</div>`;
       case 'listen-type':
         return `<p class="ex-q">Escucha y escribe lo que oyes.</p>${audioBtns(ex.say)}<input class="inp" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Tu respuesta">`;
